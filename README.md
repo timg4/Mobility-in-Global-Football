@@ -2,8 +2,19 @@
 ### A League-to-League Network Analysis
 
 **Interdisciplinary Project** — WU Wien × TU Wien
-**Author:** Tim Greß (12412672)
+**Author:** Tim Greß
 **Supervisors:** Sebastian Hattinger (WU Wien) · Prof. Emanuel Sallinger (TU Wien)
+
+![17 transfer communities detected with Leiden, coloured by the dominant community per country](results/figures/fig_community_map.png)
+
+*17 league communities detected in ~480,000 transfers (1995–2026), coloured by each country's dominant community. Interactive version: [`fig_community_map.html`](results/figures/fig_community_map.html).*
+
+**Key findings**
+
+- **The transfer market splits into 17 communities** that often follow language and history, not just geography. Portugal, Brazil, Japan and South-East Asia, for example, form one Lusophone/East-Asian bloc. Modularity Q = 0.28 vs. 0.07 under a degree-preserving null model.
+- **Stepping-stone leagues sit in the middle, not at the top.** Brokerage peaks at ~52% global standing (Netherlands, Portugal, Belgium, Poland), an inverted U.
+- **The market is getting less concentrated.** Inflow concentration falls almost monotonically over 32 seasons (Mann-Kendall τ = −0.93).
+- **Lower leagues stay domestic.** 91.9% of tier-5+ transfers are domestic vs. 56.3% in top flights.
 
 ---
 
@@ -84,6 +95,8 @@ Run the notebooks **in order** from the project root:
 | H4 – Lower-League Pathways | **Supported** — domestic share rises from 56.3 % (tier 1) to 91.9 % (tier 5+); 56.5 % of tier-5+ moves are upward |
 
 Full results: `results/tables/hypothesis_results.csv`
+
+![Bridge score vs. league standing: brokerage peaks among mid-standing leagues](results/figures/fig_h2_bridge_standing.png)
 
 ### H2 in two steps
 
